@@ -49,7 +49,7 @@ pip3 --version
 ## 3. Clone the Repository
 
 ```bash
-git clone <YOUR_REPO_URL>
+git clone https://github.com/PYTHON01100100/new_year_bot_photo.git
 cd new_year_bot_photo
 
 ```
